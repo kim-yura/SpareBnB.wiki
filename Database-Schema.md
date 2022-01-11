@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/89601983/148589495-e776cdcc-9c59-4c87-bd5f-e9e26e8e1349.png)
+![](https://user-images.githubusercontent.com/89601983/148981523-86776edc-26f5-421b-81c1-a543e861c198.png)
 
 ### `users`
 
@@ -21,10 +21,10 @@
 | city          | varchar       | not null                  |
 | state         | varchar       | not null                  |
 | country       | varchar       | not null                  |
-| lat           | decimal       | not null                  |
-| lng           | decimal       | not null                  |
+| zipcode       | varchar(50)   | not null                  |
 | name          | varchar(50)   | not null                  |
 | price         | decimal       | not null                  |
+| description   | varchar(5000) | not null                  |
 | createdAt     | timestamp     | not null                  |
 | updatedAt     | timestamp     | not null                  |
 
